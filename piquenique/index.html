@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>piquenique</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 85px 850px 1002px 425px 45px;
+            grid-template-areas:
+                "header header"
+                "main main"
+                "section aside"
+                "article article"
+                "footer footer";
+        }
+
+        header {
+            grid-area: header;
+            padding: 10px;
+            background-color: rgb(252, 205, 205);
+        }
+
+        main {
+            grid-area: main;
+            background-image: url(../img/foto1.png);
+        }
+
+        section {
+            grid-area: section;
+            background-color: rgb(252, 205, 205);
+        }
+
+        aside {
+            grid-area: aside;
+            background-color: rgb(252, 205, 205);
+        }
+
+        article {
+            grid-area: article;
+            background-color: rgb(248, 215, 215);
+        }
+
+        footer {
+            grid-area: footer;
+            background-color: rgb(252, 205, 205);
+        }
+
+        .imag {
+
+            height: 500px;
+            width: 555px;
+            padding: 50px;
+        }
+
+        p {
+            padding: 25px;
+            text-align: center;
+        }
+
+        h4 {
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+    <div class="container">
+        <header class="header">
+            <!-- <h1>EU</h1>-->
+            <nav class="navbar navbar-expand-lg bg-body-tertiary"
+                style="vertical-align: inherit;color:rgba(255, 213, 213, 0.916);border-radius: 25px;">
+                <div class="container-fluid" bis_skin_checked="1">
+                    <a class="navbar-brand" href="#">
+                        <font dir="auto"
+                            style="vertical-align: inherit;color:rgba(255, 213, 213, 0.75);border-radius: 15px;">
+                            <font dir="auto"
+                                style="vertical-align: inherit;color:rgba(212, 174, 174, 0.75);border-radius: 15px;">
+                                passeios ao ar livre</font>
+                        </font>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Alternar navegação">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent" bis_skin_checked="1">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <font dir="auto" style="vertical-align: inherit;">
+                                        <font dir="auto" style="vertical-align: inherit;">
+                                            navegação
+                                        </font>
+                                    </font>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#section">
+                                            <font dir="auto" style="vertical-align: inherit;">
+                                                <font dir="auto" style="vertical-align: inherit;">Sobre</font>
+                                            </font>
+                                        </a></li>
+                                    <li><a class="dropdown-item" href="#asida">
+                                            <font dir="auto" style="vertical-align: inherit;">
+                                                <font dir="auto" style="vertical-align: inherit;">o que levar</font>
+                                            </font>
+                                        </a></li>
+                                    <li><a class="dropdown-item" href="#articla">
+                                            <font dir="auto" style="vertical-align: inherit;">
+                                                <font dir="auto" style="vertical-align: inherit;">faça parte</font>
+                                            </font>
+                                        </a></li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+            </nav>
+
+        </header>
+        <main class="main">
+
+            <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel" bis_skin_checked="1">
+                <div class="carousel-inner" bis_skin_checked="1">
+                    <div class="carousel-item" bis_skin_checked="1">
+                        <img src="../img/foto2.png" class="d-block w-100" alt="..." height="650"
+                            preserveAspectRatio="xMidYMid slice" role="img" width="800"
+                            xmlns="http://www.w3.org/2000/svg">
+                        <title>Placeholder</title>
+                        <rect width="100%" height="100%" fill="#666">
+                    </div>
+                    <div class="carousel-item" bis_skin_checked="1">
+                        <img src="../img/foto3.png" class="d-block w-100" alt="..." height="650"
+                            preserveAspectRatio="xMidYMid slice" role="img" width="800"
+                            xmlns="http://www.w3.org/2000/svg">
+                        <title>Placeholder</title>
+                        <rect width="100%" height="100%" fill="#666">
+                    </div>
+                    <div class="carousel-item active" bis_skin_checked="1">
+                        <img src="../img/foto4.png" class="d-block w-100" alt="..." height="650"
+                            preserveAspectRatio="xMidYMid slice" role="img" width="800"
+                            xmlns="http://www.w3.org/2000/svg">
+                        <title>Placeholder</title>
+                        <rect width="100%" height="100%" fill="#555"></rect>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+        </main>
+        <section id="section"><img class="imag" src="../img/foto5.png" alt="">
+            <h4>Finge que aqui tem um texto para incentivar passeios ao ar livre</h4>
+            <p>bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla
+                bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla
+                bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla</p>
+            <p>bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla
+                bla bla bla bla bla bla bla bla bla bla bla bla</p>
+        </section>
+        <aside id="asida" class="aside">
+            <h4>O que nao pode faltar no seu passeio ao ar livre </h4>
+            <p>escolhas</p>
+
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">Bola de volei</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">lanches</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">agua</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo4</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo5</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo6</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo7</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo8</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo9</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo10</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo11</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo12</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo13</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo14</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo16</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" id="validationFormCheck1" required>
+                <label class="form-check-label" for="validationFormCheck1">exemplo17</label>
+                <div class="invalid-feedback">Example invalid feedback text</div>
+            </div>
+
+
+        </aside>
+        <article id="articla" class="article">
+            <h4>topa fazer parte desse movimento?</h4>
+            <p>bla bla bla bla </p>
+
+            <div class="mb-3">
+                <label for="exampleFormControlInput1" class="form-label" _msttexthash="318903" _msthash="180">Endereço
+                    de e-mail</label>
+                <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com"
+                    _mstplaceholder="299455" _msthash="181">
+            </div>
+            <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label" _msttexthash="483457" _msthash="182">Exemplo
+                    de área de texto</label>
+                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+            </div>
+
+            <button type="button" class="btn btn-outline-success">Success</button>
+
+        </article>
+
+        <footer class="footer">footer</footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
